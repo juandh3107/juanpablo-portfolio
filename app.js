@@ -301,40 +301,40 @@ const PROJECTS = [
     }
   },
   {
-    id: "portfolio-vercel",
-    category: "frontend",
+    id: "pyaudit-web",
+    category: "python",
     year: "2026",
-    codePreview: `// juanpablo.dev — Bilingual & Zero-Dependency\nconst app = {\n  lang: ["es", "en"],\n  theme: ["light", "dark"],\n  deploy: "Vercel Edge Network",\n  cvSync: true\n};`,
-    repo: "https://github.com/juandh3107/juanpablo-portfolio",
-    tags: ["HTML5", "CSS3", "JavaScript", "Vercel", "i18n"],
+    image: "assets/images/pyaudit.png",
+    repo: "https://github.com/juandh3107/pyaudit-web",
+    tags: ["Python 3", "Serverless API", "HTMLParser", "SEO / Security", "Vercel"],
     es: {
-      badge: "FRONTEND · VERCEL",
-      title: "Portafolio Profesional Bilingüe (ES / EN)",
+      badge: "PYTHON · VERCEL API",
+      title: "PyAudit – Auditor Técnico Web, Seguridad y SEO",
       summary:
-        "Sitio web editorial sin dependencias pesadas, con cambio instantáneo de idioma, tema claro/oscuro, filtros de proyectos, casos de estudio y descarga de CV dual.",
+        "Herramienta web full-stack con endpoint serverless en Python (/api/audit.py) que audita latencia HTTP, cabeceras de seguridad, etiquetas SEO/OpenGraph y stack tecnológico.",
       problem:
-        "Centralizar código, certificados verificados y CVs ATS en español e inglés en un enlace rápido y profesional para reclutadores internacionales.",
+        "Evaluar rápidamente la salud técnica, seguridad HTTP y SEO básico de cualquier sitio web o WordPress desde un navegador sin instalar herramientas pesadas.",
       solution:
-        "HTML5 semántico, CSS con variables de diseño, estado en JavaScript vanilla sincronizado con localStorage y configuración optimizada para Vercel.",
+        "Backend Python 3 sin dependencias externas con validación SSRF, parser HTML personalizado, puntaje ponderado (0–100) y exportación de reportes en Markdown y JSON.",
       highlights: [
-        "Cambio instantáneo ES / EN que actualiza textos, metadatos y archivo PDF del CV.",
-        "Modo claro y oscuro persistente con contraste accesible.",
-        "Arquitectura modular lista para desplegar en Vercel con carga instantánea."
+        "Endpoint serverless en Python (/api/audit.py) con protección SSRF contra IPs privadas.",
+        "Detección automática de WordPress, Laravel, PHP, Vercel, Cloudflare y cabeceras HSTS/CSP.",
+        "Interfaz bilingüe (ES/EN), medidor SVG interactivo e historial local persistente."
       ]
     },
     en: {
-      badge: "FRONTEND · VERCEL",
-      title: "Bilingual Developer Portfolio (ES / EN)",
+      badge: "PYTHON · VERCEL API",
+      title: "PyAudit – Web, Security & SEO Technical Inspector",
       summary:
-        "Zero-dependency editorial portfolio featuring instant ES/EN language switching, light/dark themes, project filtering, case study modals, and dual ATS resume downloads.",
+        "Full-stack web tool powered by a Python 3 serverless endpoint (/api/audit.py) inspecting HTTP latency, security headers, SEO/OpenGraph tags, and stack signatures.",
       problem:
-        "Presenting verified code, credentials, and both Spanish and English ATS resumes in a single fast URL tailored for international recruiters.",
+        "Quickly diagnosing HTTP security headers, response latency, and on-page SEO issues on public sites or WordPress deployments directly from the browser.",
       solution:
-        "Semantic HTML5, design-token CSS, vanilla JavaScript state persisted in localStorage, and clean Vercel deployment configuration.",
+        "Zero-dependency Python 3 serverless backend with SSRF protection, custom HTMLParser inspection, weighted 0–100 scoring, and Markdown/JSON report export.",
       highlights: [
-        "Instant ES / EN toggle syncing page copy, metadata, and downloadable PDF resume.",
-        "Persistent light and dark themes built with accessible contrast tokens.",
-        "Lightweight static architecture tuned for fast Vercel Edge delivery."
+        "Python 3 serverless handler (/api/audit.py) blocking private/loopback SSRF targets.",
+        "Automated stack detection for WordPress, Laravel, PHP, Vercel, Cloudflare, and HSTS/CSP.",
+        "Bilingual ES/EN UI with live SVG score gauge and persistent local scan history."
       ]
     }
   }
