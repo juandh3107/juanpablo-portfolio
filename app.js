@@ -81,8 +81,10 @@ const I18N = {
     modal_solution: "Arquitectura implementada",
     modal_highlights: "Puntos clave",
     modal_view_repo: "Ver código en GitHub",
+    modal_live_demo: "Demo en vivo ↗",
     modal_close: "Cerrar",
     btn_case_study: "Ver arquitectura",
+    btn_live_demo: "Demo ↗",
     btn_github: "GitHub ↗",
     placeholder_name: "Ej. María Gómez / Tech Studio",
     placeholder_email: "nombre@empresa.com",
@@ -173,8 +175,10 @@ const I18N = {
     modal_solution: "Implemented architecture",
     modal_highlights: "Key highlights",
     modal_view_repo: "View code on GitHub",
+    modal_live_demo: "Live Demo ↗",
     modal_close: "Close",
     btn_case_study: "Case study",
+    btn_live_demo: "Live Demo ↗",
     btn_github: "GitHub ↗",
     placeholder_name: "e.g. Alex Morgan / Tech Studio",
     placeholder_email: "name@company.com",
@@ -191,6 +195,7 @@ const PROJECTS = [
     category: "frontend",
     year: "2026",
     image: "assets/images/flowdesk.png",
+    demo: "https://flowdesk-crm-tau.vercel.app",
     repo: "https://github.com/juandh3107/flowdesk-crm",
     tags: ["JavaScript", "HTML5", "CSS3", "CRM", "PDF Print", "Vercel"],
     es: {
@@ -305,6 +310,7 @@ const PROJECTS = [
     category: "python",
     year: "2026",
     image: "assets/images/pyaudit.png",
+    demo: "https://pyaudit-web.vercel.app",
     repo: "https://github.com/juandh3107/pyaudit-web",
     tags: ["Python 3", "Serverless API", "HTMLParser", "SEO / Security", "Vercel"],
     es: {
@@ -430,7 +436,14 @@ function renderProjects() {
             </div>
             <div class="project-actions">
               <button type="button" class="link-btn open-case-btn" data-id="${project.id}">${dict.btn_case_study}</button>
-              <a href="${project.repo}" target="_blank" rel="noopener noreferrer" class="repo-anchor">${dict.btn_github}</a>
+              <div style="display:flex;gap:14px;align-items:center">
+                ${
+                  project.demo
+                    ? `<a href="${project.demo}" target="_blank" rel="noopener noreferrer" class="link-btn">${dict.btn_live_demo}</a>`
+                    : ""
+                }
+                <a href="${project.repo}" target="_blank" rel="noopener noreferrer" class="repo-anchor">${dict.btn_github}</a>
+              </div>
             </div>
           </div>
         </article>
@@ -465,6 +478,14 @@ function openProjectModal(projectId) {
   document.getElementById("modal-highlights-list").innerHTML = copy.highlights
     .map((item) => `<li>${item}</li>`)
     .join("");
+
+  const demoLink = document.getElementById("modal-demo-link");
+  if (project.demo) {
+    demoLink.href = project.demo;
+    demoLink.hidden = false;
+  } else {
+    demoLink.hidden = true;
+  }
 
   document.getElementById("modal-repo-link").href = project.repo;
 
