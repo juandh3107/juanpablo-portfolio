@@ -187,6 +187,44 @@ const I18N = {
 
 const PROJECTS = [
   {
+    id: "flowdesk-crm",
+    category: "frontend",
+    year: "2026",
+    image: "assets/images/flowdesk.png",
+    repo: "https://github.com/juandh3107/flowdesk-crm",
+    tags: ["JavaScript", "HTML5", "CSS3", "CRM", "PDF Print", "Vercel"],
+    es: {
+      badge: "WEB APP · VERCEL",
+      title: "FlowDesk – CRM, Tablero Kanban y Facturación Web",
+      summary:
+        "Suite operativa 100% funcional para freelancers y agencias: gestión de clientes, tablero Kanban con Drag & Drop, gráficos SVG en tiempo real, CSV e impresión de facturas PDF.",
+      problem:
+        "Centralizar el seguimiento de entregables, directorio de clientes y facturación con cálculo fiscal sin depender de múltiples herramientas pesadas.",
+      solution:
+        "Aplicación SPA modular bilingüe (ES/EN) con estado reactivo persistido en localStorage, respaldo JSON, constructor dinámico de facturas e impresión limpia vía CSS @media print.",
+      highlights: [
+        "Tablero Kanban con Drag & Drop nativo, filtros por cliente/prioridad y CRUD completo.",
+        "Constructor de facturas con ítems dinámicos, descuentos/IVA, CSV y hoja imprimible PDF.",
+        "KPIs y gráfico SVG de facturación recalculados en tiempo real al registrar cobros."
+      ]
+    },
+    en: {
+      badge: "WEB APP · VERCEL",
+      title: "FlowDesk – Client CRM, Kanban Board & Invoicing",
+      summary:
+        "Fully functional workspace for freelancers & web studios: client CRM, Drag & Drop Kanban board, live SVG revenue charts, CSV export, and printable PDF invoices.",
+      problem:
+        "Managing project deliverables, client accounts, and tax-calculated invoicing in one fast tool without switching platforms.",
+      solution:
+        "Bilingual (ES/EN) modular web app backed by localStorage persistence, JSON backup/restore, dynamic invoice math, and clean CSS print stylesheets.",
+      highlights: [
+        "Interactive Kanban workflow with native Drag & Drop, filters, and full CRUD.",
+        "Multi-line invoice builder with tax/discount calculation, CSV export, and PDF print sheet.",
+        "Live SVG revenue breakdown and KPI dashboard synced with invoice status."
+      ]
+    }
+  },
+  {
     id: "labor-social",
     category: "laravel",
     year: "2025",
