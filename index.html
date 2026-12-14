@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juan Pablo Díaz | Desarrollador Web Junior — Laravel, PHP, Python &amp; Vercel</title>
+  <meta name="description" content="Portafolio profesional de Juan Pablo Díaz Hernández, Desarrollador Web Junior y estudiante de TSU en Informática (IUTA). Proyectos en Laravel, PHP, MySQL, Python, WordPress y Vercel." />
+  <meta property="og:title" content="Juan Pablo Díaz | Desarrollador Web Junior" />
+  <meta property="og:description" content="Aplicaciones web funcionales en Laravel, PHP, MySQL, Python, WordPress y Vercel. Disponible para trabajo remoto." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">Saltar al contenido principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Inicio - Juan Pablo Díaz">
+        <span class="brand-mark" aria-hidden="true">JP</span>
+        <span class="brand-text">juanpablo<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#proyectos" data-i18n="nav_projects">Proyectos</a>
+        <a href="#stack" data-i18n="nav_stack">Stack</a>
+        <a href="#formacion" data-i18n="nav_education">Formación</a>
+        <a href="#contacto" data-i18n="nav_contact">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" id="lang-es">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" id="lang-en">EN</button>
+        </div>
+
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Cambiar tema visual" title="Cambiar tema">
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/CV_Juan_Pablo_Diaz_ES.pdf" download id="header-cv-btn" class="btn btn-primary btn-sm" data-i18n="nav_cv">Descargar CV</a>
+
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#proyectos" class="mobile-nav-link" data-i18n="nav_projects">Proyectos</a>
+        <a href="#stack" class="mobile-nav-link" data-i18n="nav_stack">Stack</a>
+        <a href="#formacion" class="mobile-nav-link" data-i18n="nav_education">Formación</a>
+        <a href="#contacto" class="mobile-nav-link" data-i18n="nav_contact">Contacto</a>
+        <a href="assets/CV_Juan_Pablo_Diaz_ES.pdf" download id="mobile-cv-btn" class="btn btn-primary" data-i18n="nav_cv">Descargar CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" data-i18n="hero_eyebrow">JUAN PABLO DÍAZ HERNÁNDEZ · CARACAS, VENEZUELA (REMOTO)</p>
+          <h1 class="hero-title" data-i18n="hero_title">Desarrollo aplicaciones web funcionales, estructuradas y listas para producción.</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Desarrollador Web Junior y estudiante de último año de TSU en Informática (IUTA). Construyo sistemas administrativos, plataformas con bases de datos relacionales y sitios web desplegados con Laravel, PHP, MySQL, Python, WordPress y Vercel.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#proyectos" class="btn btn-primary" data-i18n="hero_cta_projects">Explorar proyectos</a>
+            <a href="assets/CV_Juan_Pablo_Diaz_ES.pdf" download id="hero-cv-btn" class="btn btn-secondary" data-i18n="hero_cta_cv">Descargar CV (PDF)</a>
+          </div>
+
+          <div class="hero-links">
+            <a href="https://github.com/juandh3107" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              <span>github.com/juandh3107</span>
+            </a>
+            <a href="https://www.linkedin.com/in/juanpablodiaz-dev/" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              <span>linkedin.com/in/juanpablodiaz-dev</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen técnico">
+          <div class="hero-card-header">
+            <span class="mono-label" data-i18n="card_label">PERFIL TÉCNICO</span>
+            <span class="status-text" data-i18n="card_status">Disponible remoto</span>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt data-i18n="spec_role_label">Rol objetivo</dt>
+              <dd data-i18n="spec_role_val">Desarrollador Web Junior / Backend PHP &amp; Laravel</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_stack_label">Stack principal</dt>
+              <dd class="mono">PHP 8+ · Laravel · MySQL · Python · WordPress</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_deploy_label">Frontend &amp; Cloud</dt>
+              <dd class="mono">HTML5 · CSS3 · JS · Bootstrap 5 · Vercel · Git</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_edu_label">Formación</dt>
+              <dd data-i18n="spec_edu_val">TSU en Informática — IUTA (2024–2026)</dd>
+            </div>
+            <div class="spec-row">
+              <dt data-i18n="spec_tz_label">Zona horaria</dt>
+              <dd class="mono" data-i18n="spec_tz_val">UTC-4 (Caracas) · Sync con US/LATAM</dd>
+            </div>
+          </dl>
+          <div class="hero-card-footer">
+            <button type="button" class="copy-email-btn" id="copy-email-hero">
+              <span class="mono">juanpablod3107@gmail.com</span>
+              <span class="copy-tag" data-i18n="copy_action">Copiar</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="proyectos">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="projects_kicker">TRABAJO SELECCIONADO</p>
+            <h2 class="section-title" data-i18n="projects_title">Proyectos desarrollados y código verificable</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar proyectos por tecnología">
+            <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filter_all">Todos</button>
+            <button type="button" class="filter-tab" data-filter="laravel" role="tab" aria-selected="false">Laravel &amp; PHP</button>
+            <button type="button" class="filter-tab" data-filter="frontend" role="tab" aria-selected="false">Frontend &amp; Vercel</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="stack">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="stack_kicker">CAPACIDADES TÉCNICAS</p>
+            <h2 class="section-title" data-i18n="stack_title">Herramientas con las que construyo</h2>
+          </div>
+          <p class="section-lead" data-i18n="stack_lead">
+            Enfoque práctico en arquitectura ordenada, bases de datos relacionales, control de versiones y despliegue web rápido.
+          </p>
+        </div>
+
+        <div class="stack-columns">
+          <article class="stack-col">
+            <h3 class="stack-col-title" data-i18n="stack_cat_1">Backend y Bases de Datos</h3>
+            <ul class="stack-items">
+              <li>
+                <span class="stack-name">Laravel &amp; PHP 8+</span>
+                <span class="stack-desc" data-i18n="skill_laravel">Arquitectura MVC, rutas protegidas, controladores, Eloquent ORM, Blade y migraciones.</span>
+              </li>
+              <li>
+                <span class="stack-name">MySQL / SQL</span>
+                <span class="stack-desc" data-i18n="skill_mysql">Modelado relacional, diseño de esquemas, consultas CRUD y respaldo de datos.</span>
+              </li>
+              <li>
+                <span class="stack-name">Python</span>
+                <span class="stack-desc" data-i18n="skill_python">Fundamentos de programación, lógica algorítmica y automatización de scripts.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="stack-col">
+            <h3 class="stack-col-title" data-i18n="stack_cat_2">Frontend y Gestores CMS</h3>
+            <ul class="stack-items">
+              <li>
+                <span class="stack-name">HTML5, CSS3 &amp; JavaScript</span>
+                <span class="stack-desc" data-i18n="skill_html">Maquetación semántica, diseño responsivo, accesibilidad e interactividad limpia.</span>
+              </li>
+              <li>
+                <span class="stack-name">Bootstrap 5 &amp; Vite</span>
+                <span class="stack-desc" data-i18n="skill_bootstrap">Interfaces administrativas claras y compilación optimizada de recursos frontend.</span>
+              </li>
+              <li>
+                <span class="stack-name">WordPress</span>
+                <span class="stack-desc" data-i18n="skill_wp">Creación, personalización y administración de sitios web autogestionables.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="stack-col">
+            <h3 class="stack-col-title" data-i18n="stack_cat_3">Despliegue y Flujo Remoto</h3>
+            <ul class="stack-items">
+              <li>
+                <span class="stack-name">Vercel</span>
+                <span class="stack-desc" data-i18n="skill_vercel">Publicación continua de proyectos web con vistas previas y optimización estática.</span>
+              </li>
+              <li>
+                <span class="stack-name">Git &amp; GitHub</span>
+                <span class="stack-desc" data-i18n="skill_git">Control de versiones, ramas, documentación técnica y colaboración remota.</span>
+              </li>
+              <li>
+                <span class="stack-name" data-i18n="skill_support_name">Soporte Técnico &amp; Contenido</span>
+                <span class="stack-desc" data-i18n="skill_support_desc">Resolución de incidencias, suite Office y edición de video técnico/digital.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="formacion">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker" data-i18n="edu_kicker">FORMACIÓN Y RESPALDO</p>
+            <h2 class="section-title" data-i18n="edu_title">Educación y certificaciones verificadas</h2>
+          </div>
+        </div>
+
+        <div class="edu-layout">
+          <article class="edu-degree-card">
+            <span class="mono-label" data-i18n="edu_degree_badge">2024 – 2026 · EN CURSO</span>
+            <h3 data-i18n="edu_degree_title">Técnico Superior Universitario (TSU) en Informática</h3>
+            <p class="edu-inst">Instituto Universitario de Tecnología de Administración Industrial (IUTA – Sede Central)</p>
+            <p class="edu-summary" data-i18n="edu_degree_desc">
+              Formación universitaria en ingeniería de software, bases de datos relacionales, arquitectura de sistemas y desarrollo web aplicado a entornos reales.
+            </p>
+            <div class="edu-lang-box">
+              <strong data-i18n="edu_langs_label">Idiomas:</strong>
+              <span data-i18n="edu_langs_val">Español (Nativo) · Inglés (Básico — lectura de documentación técnica)</span>
+            </div>
+          </article>
+
+          <div class="certs-list">
+            <article class="cert-row">
+              <div class="cert-meta">
+                <span class="mono">FEB 2025 · 24H</span>
+                <span class="cert-org">IUTA — Extensión Región Capital</span>
+              </div>
+              <h3 data-i18n="cert_1_title">Módulo #1 Python Fundamentos + Básico</h3>
+              <p data-i18n="cert_1_desc">Curso aprobado en programación con Python, estructuras de datos básicas y lógica computacional.</p>
+            </article>
+
+            <article class="cert-row">
+              <div class="cert-meta">
+                <span class="mono">SEP 2024 · 24H</span>
+                <span class="cert-org">UCV — Facultad de Ciencias (CENEAC)</span>
+              </div>
+              <h3 data-i18n="cert_2_title">Introducción a la Programación – Nivel 2</h3>
+              <p data-i18n="cert_2_desc">Modularización, resolución algorítmica intermedia y buenas prácticas de programación estructurada.</p>
+            </article>
+
+            <article class="cert-row">
+              <div class="cert-meta">
+                <span class="mono">AGO 2024 · 24H</span>
+                <span class="cert-org">UCV — Facultad de Ciencias (CENEAC)</span>
+              </div>
+              <h3 data-i18n="cert_3_title">Introducción a la Programación – Nivel 1</h3>
+              <p data-i18n="cert_3_desc">Fundamentos de algoritmos, control de flujo y lógica de desarrollo de software.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contacto">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-kicker" data-i18n="contact_kicker">HABLEMOS</p>
+          <h2 class="section-title" data-i18n="contact_title">Disponible para roles junior, trainee y proyectos web</h2>
+          <p class="contact-desc" data-i18n="contact_desc">
+            Si buscas un desarrollador comprometido con código limpio, aprendizaje rápido y disponibilidad inmediata en modalidad remota (Caracas, UTC-4), escríbeme directamente.
+          </p>
+
+          <div class="contact-channels">
+            <div class="channel-item">
+              <span class="channel-label" data-i18n="contact_email_label">Correo electrónico</span>
+              <div class="channel-value-row">
+                <a href="mailto:juanpablod3107@gmail.com" class="mono">juanpablod3107@gmail.com</a>
+                <button type="button" class="btn-inline" id="copy-email-contact" data-i18n="copy_action">Copiar</button>
+              </div>
+            </div>
+            <div class="channel-item">
+              <span class="channel-label" data-i18n="contact_phone_label">Teléfono / WhatsApp</span>
+              <span class="mono">+58 412-8210854</span>
+            </div>
+            <div class="channel-item">
+              <span class="channel-label" data-i18n="contact_profiles_label">Perfiles</span>
+              <div class="channel-links">
+                <a href="https://www.linkedin.com/in/juanpablodiaz-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <span>·</span>
+                <a href="https://github.com/juandh3107" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <label for="sender-name" data-i18n="form_name_label">Tu nombre o empresa</label>
+            <input type="text" id="sender-name" name="name" required placeholder="Ej. María Gómez / Tech Studio" />
+          </div>
+          <div class="form-row">
+            <label for="sender-email" data-i18n="form_email_label">Tu correo</label>
+            <input type="email" id="sender-email" name="email" required placeholder="nombre@empresa.com" />
+          </div>
+          <div class="form-row">
+            <label for="inquiry-type" data-i18n="form_type_label">Motivo de contacto</label>
+            <select id="inquiry-type" name="type">
+              <option value="Vacante Junior / Trainee Remoto" data-i18n="opt_job">Vacante Junior / Trainee Remoto</option>
+              <option value="Proyecto Freelance (Web / Laravel / WordPress)" data-i18n="opt_freelance">Proyecto Freelance (Web / Laravel / WordPress)</option>
+              <option value="Entrevista Técnica / Networking" data-i18n="opt_network">Entrevista Técnica / Networking</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="sender-message" data-i18n="form_msg_label">Mensaje</label>
+            <textarea id="sender-message" name="message" rows="4" required placeholder="Cuéntame sobre la vacante o el proyecto..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="form_submit">Preparar correo</button>
+            <button type="button" class="btn btn-secondary" id="copy-brief-btn" data-i18n="form_copy_brief">Copiar mensaje</button>
+          </div>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-span">2026</span> Juan Pablo Díaz Hernández. <span data-i18n="footer_note">Construido con HTML5, CSS3, JavaScript y desplegado en Vercel.</span></p>
+      <div class="footer-links">
+        <a href="https://github.com/juandh3107" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/juanpablodiaz-dev/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top" data-i18n="footer_top">Volver arriba</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modal-category">LARAVEL &amp; PHP</span>
+          <h2 id="modal-title">Título del proyecto</h2>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Cerrar detalle">&times;</button>
+      </div>
+      <div class="modal-body">
+        <img id="modal-image" src="" alt="" class="modal-preview-img" />
+        <div class="modal-stack" id="modal-stack"></div>
+        <div class="modal-columns">
+          <div>
+            <h3 data-i18n="modal_problem">El reto</h3>
+            <p id="modal-problem-text"></p>
+          </div>
+          <div>
+            <h3 data-i18n="modal_solution">Arquitectura implementada</h3>
+            <p id="modal-solution-text"></p>
+          </div>
+        </div>
+        <div class="modal-highlights">
+          <h3 data-i18n="modal_highlights">Puntos clave</h3>
+          <ul id="modal-highlights-list"></ul>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#" target="_blank" rel="noopener noreferrer" id="modal-repo-link" class="btn btn-primary" data-i18n="modal_view_repo">Ver código en GitHub</a>
+        <button type="button" class="btn btn-secondary" id="modal-close-footer" data-i18n="modal_close">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
